@@ -1,5 +1,7 @@
 # Fuzzy maintenance alerts
 
+**Joint project by [Emre Yel](https://github.com/EmreYel141202) and [Beril Akoğuz](https://github.com/berilakoguz).**
+
 A NumPy experiment comparing Mamdani fuzzy inference with a deterministic baseline for heat dissipation failures.
 
 ## What happens when a missed failure costs ten times as much as a false alarm?
